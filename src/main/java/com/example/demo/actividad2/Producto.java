@@ -1,4 +1,4 @@
-package com.example.demo.actividades;
+package com.example.demo.actividad2;
 
 public class Producto {
     private String nombre;

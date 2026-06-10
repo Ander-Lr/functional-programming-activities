@@ -1,4 +1,4 @@
-package com.example.demo.actividades;
+package com.example.demo.actividad3;
 
 @FunctionalInterface
 public interface CalculadoraTributo {

@@ -27,7 +27,7 @@ Esta actividad demuestra el uso de `Predicate<T>` y `Function<T, R>` junto con *
 
 **Comando:**
 ```bash
-./mvnw exec:java -Dexec.mainClass="com.example.demo.actividades.Actividad2" -q
+./mvnw exec:java -Dexec.mainClass="com.example.demo.actividad2.Actividad2" -q
 ```
 
 **Salida en consola:**
@@ -38,7 +38,7 @@ Esta actividad demuestra la creación de la interfaz personalizada `@FunctionalI
 
 **Comando:**
 ```bash
-./mvnw exec:java -Dexec.mainClass="com.example.demo.actividades.Actividad3" -q
+./mvnw exec:java -Dexec.mainClass="com.example.demo.actividad3.Actividad3" -q
 ```
 
 **Salida en consola:**
@@ -49,7 +49,7 @@ Esta actividad demuestra cómo encadenar lógicas usando `.andThen()` y `.compos
 
 **Comando:**
 ```bash
-./mvnw exec:java -Dexec.mainClass="com.example.demo.actividades.Actividad4" -q
+./mvnw exec:java -Dexec.mainClass="com.example.demo.actividad4.Actividad4" -q
 ```
 
 **Salida en consola:**

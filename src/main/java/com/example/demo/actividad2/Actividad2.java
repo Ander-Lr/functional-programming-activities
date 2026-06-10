@@ -1,4 +1,4 @@
-package com.example.demo.actividades;
+package com.example.demo.actividad2;
 
 import java.util.ArrayList;
 import java.util.Arrays;
